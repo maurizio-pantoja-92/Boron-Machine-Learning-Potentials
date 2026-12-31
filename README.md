@@ -1,12 +1,11 @@
 # Boron cluster isomers B3–B18 (complete set, before filtering)
 
 This folder contains the full set of isomers of neutral boron clusters B_n (n = 3–18) found in the global
-minimum searches carried out with GLOMOS (García Cano, Merino and Ortiz-Chi). No filtering has been applied: every isomer from the searches is included,
-e.g. 65 isomers of B11.
+minimum searches carried out with GLOMOS (García Cano, Merino and Ortiz-Chi). All stationary points from the searches are included.
 
 ## Files
 
-One standard XYZ file per cluster size, `bNN.xyz` (NN = number of boron atoms). Within each file the isomers
+One standard XYZ file per cluster size, `bNN.xyz` (NN = number of boron atoms). Within each file, the isomers
 are sorted from lowest to highest energy, so the first structure is the global minimum.
 
 Each structure has the usual XYZ layout:
@@ -34,6 +33,6 @@ followed by the isomer ID (`boronNN_XXX`). Coordinates are in Å.
 
 Total: 248 isomers for B3–B12 and 3457 for B13–B18 (3705 in all).
 
-These structures have been used for benchmarking potentials and as a starting point for generating training data through different sampling methods (ab initio molecular dynamics and sampling along normal modes).
+These structures were used to benchmark potentials and as a starting point for generating training data through different sampling methods (ab initio molecular dynamics and normal-mode sampling).
 
 Note: the IDs in `b04.xyz` read `boron05_001`–`boron05_003`, although the structures are B4.
