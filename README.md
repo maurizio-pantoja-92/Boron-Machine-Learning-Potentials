@@ -10,6 +10,7 @@ The final database from the active learning process is
 **molecules.xyz**, which includes 6119 configurations.
 
 The structures obtained by relaxing the geometries of 65 isomers of B11 using the potentials of the committee are stored in:
+
 pot18-001-calc1.xyz, 
 pot18-001-calc2.xyz, 
 pot18-001-calc3.xyz, 
