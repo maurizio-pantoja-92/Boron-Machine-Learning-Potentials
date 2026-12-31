@@ -3,8 +3,8 @@ The folder pot18 contains a committee of 5 compiled NequIP models for B11 (boron
 model123.nequip.pt2, 
 model234.nequip.pt2, 
 model345.nequip.pt2, 
-model456.nequip.pt2, 
-model567.nequip.pt2
+model456.nequip.pt2, and 
+model567.nequip.pt2.
 
 The final database from the active learning process is:
 molecules.xyz
