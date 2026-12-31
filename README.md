@@ -1,2 +1,2 @@
-# Boron-Machine-Learning-Potentials
-Databases and trained interatomic potentials for boron clusters
+# Boron cations database
+This branch contains cationic boron cluster structures to be used for dataset generation for training machine learning interatomic potentials.
