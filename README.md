@@ -33,6 +33,6 @@ followed by the isomer ID (`boronNN_XXX`). Coordinates are in Å.
 
 Total: 248 isomers for B3–B12 and 3457 for B13–B18 (3705 in all).
 
-These structures were used to benchmark potentials and as a starting point for generating training data through different sampling methods (ab initio molecular dynamics and normal-mode sampling).
+These structures were used to benchmark machine learning interatomic potentials and as a starting point for generating training data through different sampling methods (ab initio molecular dynamics and normal-mode sampling).
 
 Note: the IDs in `b04.xyz` read `boron05_001`–`boron05_003`, although the structures are B4.
