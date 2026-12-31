@@ -1,12 +1,12 @@
 # Potentials-B11-Active-Training-Final
 The folder pot18 contains a committee of 5 compiled NequIP models for B11 (boron 11), trained through active learning:
-model123.nequip.pt2
-model234.nequip.pt2
-model345.nequip.pt2
-model456.nequip.pt2
+model123.nequip.pt2, 
+model234.nequip.pt2, 
+model345.nequip.pt2, 
+model456.nequip.pt2, 
 model567.nequip.pt2
 
-The final database of the active learning process is:
+The final database from the active learning process is:
 molecules.xyz
 
 The structures obtained by relaxing the geometries of 65 isomers of B11 using the potentials of the committee are stored in:
